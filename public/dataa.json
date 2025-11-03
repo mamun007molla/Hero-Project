@@ -1,0 +1,506 @@
+[
+  {
+    "image": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Flarge%2FiPhone-15-Plus-(2)-(6)-5363.jpg&w=3840&q=100",
+    "title": "iPhone 15 Pro",
+    "companyName": "Apple",
+    "id": 1,
+    "description": "The iPhone 15 Pro represents Apple’s vision of the future of smartphones. Built with aerospace-grade titanium, powered by the lightning-fast A17 Pro chip, and featuring an adaptive 120Hz ProMotion display, it delivers extraordinary performance. The all-new Action Button and advanced triple-camera system redefine mobile photography, while iOS ensures seamless performance, privacy, and integration across all Apple devices.",
+    "size": 85,
+    "reviews": 3200,
+    "ratingAvg": 4.8,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 64 },
+      { "name": "2 star", "count": 96 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1920 }
+    ]
+  },
+  {
+    "image": "https://mobilebuzzbd.com/wp-content/uploads/2024/02/Galaxy-S24-Ultra-Titanium-Yellow.jpg",
+    "title": "Galaxy S24 Ultra",
+    "companyName": "Samsung",
+    "id": 2,
+    "description": "The Samsung Galaxy S24 Ultra is the ultimate Android experience, blending productivity and creativity. Featuring an ultra-bright AMOLED 120Hz display, S-Pen support, and an industry-leading 200MP quad-camera, it’s made for professionals and creators. With Galaxy AI, it delivers real-time translation, smart photo editing, and personalized automation — all in a durable titanium body.",
+    "size": 78,
+    "reviews": 2800,
+    "ratingAvg": 4.7,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 84 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 336 },
+      { "name": "4 star", "count": 840 },
+      { "name": "5 star", "count": 1400 }
+    ]
+  },
+  {
+    "image": "https://ddfndelma2gpn.cloudfront.net/color/503/pixel_8_pro_4_bay.webp",
+    "title": "Pixel 8 Pro",
+    "companyName": "Google",
+    "id": 3,
+    "description": "Google’s Pixel 8 Pro combines powerful AI with an elegant design. Driven by the custom Tensor G3 processor, it offers real-time translation, Magic Eraser for photos, and improved call screening. Its advanced camera sensors capture stunning low-light photos, and Android’s clean, fluid experience ensures speed, security, and monthly feature updates for years.",
+    "size": 74,
+    "reviews": 4100,
+    "ratingAvg": 4.6,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 123 },
+      { "name": "2 star", "count": 205 },
+      { "name": "3 star", "count": 820 },
+      { "name": "4 star", "count": 1312 },
+      { "name": "5 star", "count": 1640 }
+    ]
+  },
+  {
+    "image": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/FL1C-BB-03?qlt=90&wid=1253&hei=705&extendN=0.12,0.12,0.12,0.12&bgc=FFFFFFFF&fmt=jpg",
+    "title": "Surface Laptop Studio 2",
+    "companyName": "Microsoft",
+    "id": 4,
+    "description": "Microsoft’s Surface Laptop Studio 2 is the creative powerhouse for designers and developers. Its unique hinge design converts seamlessly between laptop, stage, and studio modes. Featuring Intel’s latest processors, NVIDIA RTX graphics, and a vivid PixelSense touchscreen, it’s built for multitasking, 3D rendering, and digital art with Surface Pen support.",
+    "size": 125,
+    "reviews": 3500,
+    "ratingAvg": 4.5,
+    "downloads": 1300000,
+    "ratings": [
+      { "name": "1 star", "count": 175 },
+      { "name": "2 star", "count": 280 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 1120 },
+      { "name": "5 star", "count": 1225 }
+    ]
+  },
+  {
+    "image": "https://sonysmart.com.bd/public/uploads/all/Cet31sXX4F5z5O31rl3aBQjyfEwoUiI0ipcfJel4.jpg",
+    "title": "PlayStation 5",
+    "companyName": "Sony",
+    "id": 5,
+    "description": "The PlayStation 5 redefines next-gen gaming with its ultra-fast SSD, ray tracing graphics, and 4K performance. Designed for immersive gameplay, its DualSense controller delivers adaptive triggers and haptic feedback that make every moment come alive. Combined with the PS Plus ecosystem and exclusive titles, PS5 stands as the leader in console gaming.",
+    "size": 825,
+    "reviews": 9600,
+    "ratingAvg": 4.9,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 192 },
+      { "name": "2 star", "count": 288 },
+      { "name": "3 star", "count": 960 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 5760 }
+    ]
+  },
+  {
+    "image": "https://ddfndelma2gpn.cloudfront.net/color/1027/MacBook_Air_M3_Midnight.webp",
+    "title": "MacBook Air M3",
+    "companyName": "Apple",
+    "id": 6,
+    "description": "Powered by the revolutionary Apple M3 chip, the MacBook Air delivers desktop-class performance in an ultra-thin chassis. With up to 18 hours of battery life, a Liquid Retina display, and macOS Sonoma, it’s the perfect balance of speed, efficiency, and portability for students, professionals, and creators alike.",
+    "size": 120,
+    "reviews": 7800,
+    "ratingAvg": 4.8,
+    "downloads": 2600000,
+    "ratings": [
+      { "name": "1 star", "count": 156 },
+      { "name": "2 star", "count": 234 },
+      { "name": "3 star", "count": 780 },
+      { "name": "4 star", "count": 1950 },
+      { "name": "5 star", "count": 4680 }
+    ]
+  },
+  {
+    "image": "https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Flarge%2FGalaxy-Watch6-Graphite-6125.jpg&w=3840&q=100",
+    "title": "Galaxy Watch 6",
+    "companyName": "Samsung",
+    "id": 7,
+    "description": "The Galaxy Watch 6 is a blend of health, style, and performance. With advanced heart-rate monitoring, ECG, sleep analysis, and fitness tracking, it keeps you connected and healthy. Its rotating bezel and durable Sapphire Glass design make it both functional and fashionable, powered by Wear OS with Google integration.",
+    "size": 60,
+    "reviews": 5100,
+    "ratingAvg": 4.5,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 255 },
+      { "name": "2 star", "count": 408 },
+      { "name": "3 star", "count": 1275 },
+      { "name": "4 star", "count": 1632 },
+      { "name": "5 star", "count": 1530 }
+    ]
+  },
+  {
+    "image": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/PT_RGB_Windows11_Pro_EN_375x375",
+    "title": "Windows 11 Pro",
+    "companyName": "Microsoft",
+    "id": 8,
+    "description": "Windows 11 Pro delivers a modern, refined experience with improved multitasking, snap layouts, and deep integration with Microsoft 365. Its focus on security with TPM 2.0 and BitLocker makes it ideal for professionals and enterprises. With a sleek interface and AI-driven features, it’s the most productive Windows ever.",
+    "size": 5200,
+    "reviews": 6200,
+    "ratingAvg": 4.6,
+    "downloads": 4000000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 496 },
+      { "name": "3 star", "count": 1240 },
+      { "name": "4 star", "count": 1984 },
+      { "name": "5 star", "count": 2170 }
+    ]
+  },
+  {
+    "image": "https://cdn.shopz.com.bd/2023/09/Meta-Quest-3-Price-in-Bangladesh.jpg",
+    "title": "Meta Quest 3",
+    "companyName": "Meta",
+    "id": 9,
+    "description": "Meta Quest 3 brings immersive virtual reality experiences to life with its powerful Snapdragon XR2 Gen 2 processor. It offers stunning mixed-reality passthrough, high-resolution displays, and access to the growing Meta Horizon ecosystem. Perfect for gaming, fitness, and VR exploration, it’s a gateway to the metaverse.",
+    "size": 180,
+    "reviews": 4300,
+    "ratingAvg": 4.7,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 129 },
+      { "name": "2 star", "count": 215 },
+      { "name": "3 star", "count": 516 },
+      { "name": "4 star", "count": 1290 },
+      { "name": "5 star", "count": 2150 }
+    ]
+  },
+  {
+    "image": "https://www.penguin.com.bd/wp-content/uploads/2025/02/download-2025-02-19T132416.785.webp",
+    "title": "Fire TV Stick 4K Max",
+    "companyName": "Amazon",
+    "id": 10,
+    "description": "Amazon’s Fire TV Stick 4K Max turns any TV into a smart entertainment hub. Stream in Dolby Vision and Atmos, control your home with Alexa, and enjoy apps like Netflix, Disney+, and Prime Video in stunning 4K quality — all in a device smaller than your palm.",
+    "size": 25,
+    "reviews": 5600,
+    "ratingAvg": 4.5,
+    "downloads": 4800000,
+    "ratings": [
+      { "name": "1 star", "count": 280 },
+      { "name": "2 star", "count": 448 },
+      { "name": "3 star", "count": 1120 },
+      { "name": "4 star", "count": 1792 },
+      { "name": "5 star", "count": 1960 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/f2/ee/cdf2eef0-73fd-fc1b-da74-90a6cf0f43f3/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-0-85-220.png/1200x600wa.png",
+    "title": "Netflix App",
+    "companyName": "Netflix",
+    "id": 11,
+    "description": "Netflix revolutionizes entertainment streaming with its massive library of movies, shows, and award-winning Originals. Whether you’re binge-watching on your TV, phone, or laptop, its smart recommendations and high-definition playback ensure an unparalleled viewing experience.",
+    "size": 38,
+    "reviews": 9600,
+    "ratingAvg": 4.7,
+    "downloads": 7200000,
+    "ratings": [
+      { "name": "1 star", "count": 288 },
+      { "name": "2 star", "count": 480 },
+      { "name": "3 star", "count": 1152 },
+      { "name": "4 star", "count": 2880 },
+      { "name": "5 star", "count": 4800 }
+    ]
+  },
+  {
+    "image": "https://i.scdn.co/image/ab6765630000ba8a4fa66af044224e5cd1560360",
+    "title": "Spotify Premium",
+    "companyName": "Spotify",
+    "id": 12,
+    "description": "Spotify Premium offers ad-free, high-quality music and podcast streaming. Discover personalized playlists, AI-driven recommendations, and offline downloads. With over 80 million tracks, it’s the ultimate destination for music lovers worldwide.",
+    "size": 65,
+    "reviews": 8800,
+    "ratingAvg": 4.8,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 176 },
+      { "name": "2 star", "count": 264 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 5280 }
+    ]
+  },
+  {
+    "image": "https://yt3.googleusercontent.com/ytc/AIdro_l-6FQr2F5viYuELhfXHiUU46MqDNZkXPwUqbdZagQMt9A=s900-c-k-c0x00ffffff-no-rj",
+    "title": "YouTube Music",
+    "companyName": "Google",
+    "id": 13,
+    "description": "YouTube Music combines Google’s search power with an immense song library. Stream official albums, live performances, and remixes — all personalized by your listening habits. Seamlessly switch between audio and video playback without interruptions.",
+    "size": 55,
+    "reviews": 7200,
+    "ratingAvg": 4.6,
+    "downloads": 9500000,
+    "ratings": [
+      { "name": "1 star", "count": 360 },
+      { "name": "2 star", "count": 576 },
+      { "name": "3 star", "count": 1440 },
+      { "name": "4 star", "count": 2304 },
+      { "name": "5 star", "count": 2520 }
+    ]
+  },
+  {
+    "image": "https://dazzle.com.bd/_next/image?url=https%3A%2F%2Fdazzle.sgp1.cdn.digitaloceanspaces.com%2F22055%2FAmazon-Echo-Dot-5th-Gen-Speaker-(3).png&w=640&q=75",
+    "title": "Amazon Echo (5th Gen)",
+    "companyName": "Amazon",
+    "id": 14,
+    "description": "Amazon Echo is your smart assistant powered by Alexa. It plays music, controls your smart home, answers questions, and connects seamlessly with hundreds of IoT devices. The 5th Gen adds improved sound quality and adaptive voice detection for your home.",
+    "size": 100,
+    "reviews": 8700,
+    "ratingAvg": 4.7,
+    "downloads": 5500000,
+    "ratings": [
+      { "name": "1 star", "count": 261 },
+      { "name": "2 star", "count": 435 },
+      { "name": "3 star", "count": 1044 },
+      { "name": "4 star", "count": 2610 },
+      { "name": "5 star", "count": 4350 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/15.png",
+    "title": "Tesla App",
+    "companyName": "Tesla",
+    "id": 15,
+    "description": "The Tesla App connects you to your electric vehicle and energy products in real time. From checking battery status to summoning your car, it provides full control and monitoring. With frequent updates, it’s an essential tool for Tesla owners.",
+    "size": 68,
+    "reviews": 6100,
+    "ratingAvg": 4.6,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 305 },
+      { "name": "2 star", "count": 488 },
+      { "name": "3 star", "count": 1220 },
+      { "name": "4 star", "count": 1952 },
+      { "name": "5 star", "count": 2135 }
+    ]
+  },
+  {
+    "image": "https://i.imgur.com/16.png",
+    "title": "NVIDIA GeForce NOW",
+    "companyName": "NVIDIA",
+    "id": 16,
+    "description": "GeForce NOW is NVIDIA’s cloud gaming platform that lets you play high-end PC games from anywhere. With RTX ray tracing, ultra-low latency streaming, and access to Steam and Epic libraries, it brings desktop-grade gaming to any device.",
+    "size": 150,
+    "reviews": 9400,
+    "ratingAvg": 4.7,
+    "downloads": 6000000,
+    "ratings": [
+      { "name": "1 star", "count": 282 },
+      { "name": "2 star", "count": 470 },
+      { "name": "3 star", "count": 1128 },
+      { "name": "4 star", "count": 2820 },
+      { "name": "5 star", "count": 4700 }
+    ]
+  },
+  {
+    "image": "https://images.sftcdn.net/images/t_app-icon-m/p/2486f21e-867f-42e2-ae4f-27a6359b8c2b/1955750890/zoom-icon.png",
+    "title": "Zoom Meetings",
+    "companyName": "Zoom",
+    "id": 17,
+    "description": "Zoom Meetings is the leading video conferencing solution for teams and enterprises. It supports HD audio/video calls, breakout rooms, recording, and webinar hosting — all with enterprise-grade security and reliability.",
+    "size": 75,
+    "reviews": 10500,
+    "ratingAvg": 4.5,
+    "downloads": 9500000,
+    "ratings": [
+      { "name": "1 star", "count": 525 },
+      { "name": "2 star", "count": 840 },
+      { "name": "3 star", "count": 2625 },
+      { "name": "4 star", "count": 3360 },
+      { "name": "5 star", "count": 3150 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Slack_Technologies_Logo.svg/1280px-Slack_Technologies_Logo.svg.png",
+    "title": "Slack",
+    "companyName": "Salesforce",
+    "id": 18,
+    "description": "Slack redefines workplace communication with organized channels, file sharing, and deep integrations. Whether your team is remote or in-office, it centralizes collaboration and syncs with tools like Google Drive, Jira, and Zoom.",
+    "size": 60,
+    "reviews": 8000,
+    "ratingAvg": 4.4,
+    "downloads": 5200000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 640 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 2560 },
+      { "name": "5 star", "count": 2800 }
+    ]
+  },
+  {
+    "image": "https://media.geeksforgeeks.org/wp-content/uploads/20231113160831/Screenshot-(470).webp",
+    "title": "GitHub Desktop",
+    "companyName": "GitHub",
+    "id": 19,
+    "description": "GitHub Desktop simplifies version control for developers. Manage commits, branches, and pull requests visually without command-line complexity. Integrated with GitHub’s ecosystem, it’s perfect for professionals and beginners alike.",
+    "size": 90,
+    "reviews": 4400,
+    "ratingAvg": 4.6,
+    "downloads": 2300000,
+    "ratings": [
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 352 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 1408 },
+      { "name": "5 star", "count": 1540 }
+    ]
+  },
+  {
+    "image": "https://images.sftcdn.net/images/t_app-icon-m/p/bbdedd58-96bf-11e6-ab2f-00163ed833e7/2782924292/adobe-photoshop-icon.png",
+    "title": "Adobe Photoshop",
+    "companyName": "Adobe",
+    "id": 20,
+    "description": "Adobe Photoshop remains the world’s leading creative software for photo and graphic editing. With AI-powered tools like Generative Fill, Smart Objects, and Layer Masks, it enables limitless creativity for designers, photographers, and artists.",
+    "size": 120,
+    "reviews": 15500,
+    "ratingAvg": 4.9,
+    "downloads": 11000000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 465 },
+      { "name": "3 star", "count": 1550 },
+      { "name": "4 star", "count": 3875 },
+      { "name": "5 star", "count": 9300 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1024px-LinkedIn_icon.svg.png",
+    "title": "LinkedIn",
+    "companyName": "Microsoft",
+    "id": 21,
+    "description": "LinkedIn is the world’s largest professional network, connecting over 800 million users worldwide. It helps people find jobs, build personal brands, and engage with professional communities through posts, hiring tools, and learning courses.",
+    "size": 40,
+    "reviews": 9700,
+    "ratingAvg": 4.5,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 485 },
+      { "name": "2 star", "count": 776 },
+      { "name": "3 star", "count": 2425 },
+      { "name": "4 star", "count": 2716 },
+      { "name": "5 star", "count": 3298 }
+    ]
+  },
+  {
+    "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAw1BMVEUAYf739fIAYP769/IAW/4AXf4AWf78+fIAWP7//PEAVf4AU/4AT/8AVv4ASf8ATf/x8vL///AAUf/r7fP++/Hj5/MAR/98mvrO1/XJ1PXT2/Tv8PPZ3/QARf9mi/vf5fOuv/e9zPabsvhPffyNqfk6cP0AQP+6yPaIpPmnuvdEdfyWrvgsZv1chfy2w/dvk/tGf/teh/t1lfp+nvlVi/tAZ/5OePxmhPs9a/1Ccv0AZv1xkPujsvgAOv9dk/oYcP2FmPpm+dLdAAALgklEQVR4nO2caXeiyhaGoQZKGQQFoyBRGYyiqFH7pE2be875/7/qgsE2GlBGte+t52PWSq1dtcuqPbwFw1AoFAqFQqFQKBQKhUKhUCgUCoVCoVAoFAqFQqFQKBQKhUKhUCgUyv8roIZKGQdJpQxTP...",
+    "title": "Dropbox",
+    "companyName": "Dropbox",
+    "id": 22,
+    "description": "Dropbox makes file sharing and cloud storage effortless. Sync files across devices, collaborate on projects, and maintain secure backups. With Smart Sync and Paper integration, it’s a trusted tool for modern teams.",
+    "size": 85,
+    "reviews": 6300,
+    "ratingAvg": 4.6,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 315 },
+      { "name": "2 star", "count": 504 },
+      { "name": "3 star", "count": 1260 },
+      { "name": "4 star", "count": 2016 },
+      { "name": "5 star", "count": 2205 }
+    ]
+  },
+  {
+    "image": "https://www.computervillage.com.bd/image/cache/catalog/processor/intel/core-i9-14900k/intel-core-i9-14900k-processor-550x550.jpg",
+    "title": "Intel Core i9",
+    "companyName": "Intel",
+    "id": 23,
+    "description": "Intel’s 13th Gen Core i9 processors deliver blistering speeds and multitasking power. Built on hybrid architecture with performance and efficiency cores, they offer unmatched gaming and productivity performance.",
+    "size": 2400,
+    "reviews": 7200,
+    "ratingAvg": 4.8,
+    "downloads": 3800000,
+    "ratings": [
+      { "name": "1 star", "count": 144 },
+      { "name": "2 star", "count": 216 },
+      { "name": "3 star", "count": 720 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 4320 }
+    ]
+  },
+  {
+    "image": "https://www.ucc.com.bd/image/cache/catalog/processor/amd/ryzen-9-5900x/amd-ryzen-9-5900x-processor-500x500.jpg.webp",
+    "title": "AMD Ryzen 9",
+    "companyName": "AMD",
+    "id": 24,
+    "description": "AMD Ryzen 9 CPUs offer extreme performance for gamers and creators. With Zen 4 architecture and integrated RDNA graphics, it balances power efficiency with incredible processing capability for modern workflows.",
+    "size": 2600,
+    "reviews": 6900,
+    "ratingAvg": 4.7,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 207 },
+      { "name": "2 star", "count": 345 },
+      { "name": "3 star", "count": 828 },
+      { "name": "4 star", "count": 1725 },
+      { "name": "5 star", "count": 3450 }
+    ]
+  },
+  {
+    "image": "https://www.apple.com/newsroom/images/media/introducing-apple-vision-pro/Apple-WWDC23-Vision-Pro-glass-230605_big.jpg.large.jpg",
+    "title": "Apple Vision Pro",
+    "companyName": "Apple",
+    "id": 25,
+    "description": "Apple Vision Pro blends digital content seamlessly with the physical world. Featuring micro-OLED displays and spatial computing, it allows users to work, watch, and connect in a truly immersive way — redefining AR technology.",
+    "size": 160,
+    "reviews": 5200,
+    "ratingAvg": 4.8,
+    "downloads": 1900000,
+    "ratings": [
+      { "name": "1 star", "count": 104 },
+      { "name": "2 star", "count": 156 },
+      { "name": "3 star", "count": 520 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 3120 }
+    ]
+  },
+  {
+    "image": "https://signin.aws.amazon.com/static/image/aws_logo_smile.png",
+    "title": "AWS Cloud Console",
+    "companyName": "Amazon Web Services",
+    "id": 26,
+    "description": "AWS Cloud Console offers scalable cloud computing, AI services, and storage infrastructure used by millions of businesses. It powers everything from startups to Fortune 500 companies with on-demand global resources.",
+    "size": 500,
+    "reviews": 8800,
+    "ratingAvg": 4.8,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 176 },
+      { "name": "2 star", "count": 264 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 5280 }
+    ]
+  },
+  {
+    "image": "https://avatars.githubusercontent.com/u/2810941?s=200&v=4",
+    "title": "Google Cloud Platform",
+    "companyName": "Google",
+    "id": 27,
+    "description": "Google Cloud Platform delivers reliable infrastructure, machine learning, and analytics at global scale. From Firebase to BigQuery, GCP empowers developers and enterprises with intelligent tools for innovation.",
+    "size": 450,
+    "reviews": 9200,
+    "ratingAvg": 4.7,
+    "downloads": 6800000,
+    "ratings": [
+      { "name": "1 star", "count": 276 },
+      { "name": "2 star", "count": 460 },
+      { "name": "3 star", "count": 1104 },
+      { "name": "4 star", "count": 2760 },
+      { "name": "5 star", "count": 4600 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMdM9MEQ0ExL1PmInT3U5I8v63YXBEdoIT0Q&s",
+    "title": "OpenAI ChatGPT",
+    "companyName": "OpenAI",
+    "id": 28,
+    "description": "ChatGPT by OpenAI is an advanced AI language model that understands and generates human-like text. It powers education, business, and creative industries with conversational intelligence, automation, and problem-solving capabilities.",
+    "size": 100,
+    "reviews": 11000,
+    "ratingAvg": 4.9,
+    "downloads": 12000000,
+    "ratings": [
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 330 },
+      { "name": "3 star", "count": 1100 },
+      { "name": "4 star", "count": 2750 },
+      { "name": "5 star", "count": 6600 }
+    ]
+  }
+]
