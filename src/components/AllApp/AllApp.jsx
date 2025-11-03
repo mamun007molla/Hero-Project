@@ -11,7 +11,7 @@ const AllApp = ({d}) => {
               <figure className="flex-1">
                 <img
                   src={d.image}
-                  alt="Shoes"
+                  alt=""
                 />
               </figure>
               <div className="">

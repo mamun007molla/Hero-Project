@@ -5,7 +5,7 @@ import st from "../../assets/fi_1828884 (1).png";
 import like from "../../assets/fi_17817684.png";
 import { addToDb, getStoreApp } from "../../utility/addToDb";
 import { useState } from "react";
-import Chart from "../../components/chart/Chart";
+
 import {
   BarChart,
   Bar,
@@ -16,7 +16,10 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
+import Swal from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
 
+const MySwal = withReactContent(Swal)
 const AppDetail = () => {
   const [install, setInstall] = useState(false);
   const { id } = useParams();
@@ -35,6 +38,11 @@ const AppDetail = () => {
   } = singleData;
   const getData = getStoreApp();
   const handleInstallApp = (id) => {
+    MySwal.fire({
+  title:"Good Job",
+  text:'You installed the App',
+  icon:"success"
+});
     addToDb(id);
     if (!getData.includes(id)) {
       setInstall(!install);

@@ -1,3 +1,4 @@
+
 export const getStoreApp=()=>{
     const storeAppStr=localStorage.getItem('installApp');
     if (storeAppStr){
@@ -9,6 +10,7 @@ export const getStoreApp=()=>{
 }
 
 export const addToDb=id=>{
+  
     const storeAppData=getStoreApp();
     if (storeAppData.includes(id)){
         alert("already exist")
